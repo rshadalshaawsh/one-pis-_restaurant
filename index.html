@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Onip ece</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  
+    <!-- الهيدر -->
+    <header class="p-3 bg-dark text-white">
+      <div class="container">
+        <div class="d-flex flex-wrap align-items-center justify-content-between">
+          <a href="index.html" class="d-flex align-items-center mb-2 mb-lg-0 text-white text-decoration-none">
+            <span class="fs-4">One Piece</span>
+          </a>
+  
+          <ul class="nav">
+            <li><a href="index.html" class="nav-link px-2 text-white">الرئيسية</a></li>
+            <li><a href="login.html" class="nav-link px-2 text-white">  <i class="fa-solid fa-user"></i>  تسجيل الدخول</a></li>
+            <li><a href="about.html" class="nav-link px-2 text-white">من نحن</a></li>
+          <li><a href="contact.html" class="nav-link px-2 text-white">تواصل معنا</a></li>
+          </ul>
+        </div>
+      </div>
+    </header>
+  
+
+
+  <!-- قسم الهيرو -->
+  <section id="home" class="hero-container d-flex align-items-center justify-content-between p-5">
+    <div class="hero-left">
+      <h2>مرحباً بك في مطعم ون بيس</h2>
+      <p>أفضل الأطباق مع لمسة خاصة.</p>
+      <div class="hero-actions">
+        <button class="btn btn-primary" onclick="window.location.href='modals/pizza.html'" >جرب البيتزا</button>
+        <button class="btn btn-success" onclick="window.location.href='modals/salad.html'" >جرب السلطة </button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="images/hero.jpg" alt="Hero" class="hero-img img-fluid">
+    </div>
+  </section>
+
+ <!-- الكاروسيل -->
+<section class="container my-5">
+  <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      
+      <!-- الصورة الأولى -->
+      <div class="carousel-item active">
+        <img src="images/restaurant.jpg" class="d-block w-100" alt="مطعم">
+      </div>
+      
+      <!-- الصورة الثانية -->
+      <div class="carousel-item">
+        <img src="images/pizza.jpg" class="d-block w-100" alt="بيتزا">
+      </div>
+      
+      <!-- الصورة الثالثة -->
+      <div class="carousel-item">
+        <img src="images/salad.jpg" class="d-block w-100" alt="سلطة">
+      </div>
+    
+    </div>
+
+    <!-- أزرار التنقل -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+  <!-- قائمة الطعام -->
+  <main class="container my-5">
+    <h2 class="text-center mb-4">قائمة الطعام</h2>
+    <div class="row g-4 text-center">
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/salad.jpg" class="card-img-top" alt="سلطة">
+          <div class="card-body">
+            <h5 class="card-title">سلطة</h5>
+            <button class="btn btn-sm btn-primary" data-load-modal="modals/salad.html">عرض التفاصيل</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/sushi.jpg" class="card-img-top" alt="سوشي">
+          <div class="card-body">
+            <h5 class="card-title">سوشي</h5>
+            <button class="btn btn-sm btn-primary" data-load-modal="modals/sushi.html">عرض التفاصيل</button>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card">
+          <img src="images/pizza.jpg" class="card-img-top" alt="بيتزا">
+          <div class="card-body">
+            <h5 class="card-title">بيتزا</h5>
+            <button class="btn btn-sm btn-primary" data-load-modal="modals/pizza.html">عرض التفاصيل</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- الفوتر -->
+  <footer class="bg-light text-center py-3">
+    © 2025 One Piece
+  </footer>
+
+  <!-- المودال -->
+  <div class="modal fade" id="dynamicModal" tabindex="-1">
+    <div class="modal-dialog modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">التفاصيل</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">...</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- المكتبات -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/toastr.js/latest/toastr.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
